@@ -452,9 +452,18 @@ table#player img {
     overflow: hidden !important;
     transition: 0.2s; 
     display: block;
-	width: 90%;
+	width: 95%;
+    margin-left: -10px;
+    margin-top: 10px;
    border: none !important;
         filter: drop-shadow(5px 5px 5px rgba(0,0,0,0.55)) !important;
+}
+
+@media only screen and (max-width: 768px) {
+    #fraCaveList > table {
+        width: 90%;
+        margin-left: -20px;
+    }
 }
 #pride:nth-child(6) {
     display: none;
